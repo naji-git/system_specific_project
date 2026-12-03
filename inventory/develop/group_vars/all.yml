@@ -7,6 +7,9 @@ is_develop_env: true
 base_directory: "/home/ansible/rhel_patch"
 patch_directory: "/home/ansible/patch"
 
+rhel_system_platform: "kasou"
+rhel_pre_check_boot_space_mount_point: "/"
+
 httpd_in_use: true
 
 ###is_develop_env: trueの有効化
